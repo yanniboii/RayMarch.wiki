@@ -1,9 +1,12 @@
 # Description
-Ray marching is a rendering technique that renders an image by sending out a ray for each pixel on the screen. For each ray, you measure the distance it has to the nearest object in the scene, and if that distance is smaller than some arbitrary number(epsilon) you give the pixel the color of the object. otherwise, you keep checking until the distance exceeds the maximum distance that you have defined.
+Ray marching is a rendering technique that renders an image by sending out a ray for each pixel on the screen. For each ray, you measure the distance it has to the nearest object in the scene, and if that distance is smaller than some arbitrary number(epsilon) you give the pixel the color of the object. 
+Otherwise, you keep checking until the distance exceeds the maximum distance that you have defined.
 
-The ways in which a ray marcher can be used vary a lot.
+The ways in which a ray marcher can be used vary a lot. Here are a few examples:
+![image](https://github.com/yanniboii/RayMarch/assets/125374308/4e7cb13a-96f9-498c-ae00-df0162fe0fb0)
 
-**Evaluation Proposal:** Make a raymarcher in unity and compare the fps using [different parameters](Number of cubes, number of spheres number of spheres and cubes, with normal calculation).
+
+**Evaluation Proposal:** Make a raymarcher in unity and compare the fps using [different parameters](Number of cubes, number of spheres number of spheres, and cubes, with normal calculation).
 
 ## Sources
 
