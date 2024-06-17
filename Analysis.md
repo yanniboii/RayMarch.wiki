@@ -3,7 +3,7 @@ Ray marching is a rendering technique that renders an image by sending out a ray
 Otherwise, you keep checking until the distance exceeds the maximum distance that you have defined.
 
 The ways in which a ray marcher can be used vary a lot. Here are a few examples:
-* Particle based fluid simulations[https://matthias-research.github.io/pages/publications/sca03.pdf](https://matthias-research.github.io/pages/publications/sca03.pdf)
+* Particle based fluid simulations [https://matthias-research.github.io/pages/publications/sca03.pdf](https://matthias-research.github.io/pages/publications/sca03.pdf)
 
 **Evaluation Proposal:** Make a raymarcher in unity and compare the fps using [different parameters](Number of cubes, number of spheres number of spheres, and cubes, with normal calculation).
 
