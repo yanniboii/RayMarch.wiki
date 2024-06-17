@@ -1,8 +1,10 @@
 # Description
 Ray marching is a rendering technique that renders an image by sending out a ray for each pixel on the screen. For each ray, you measure the distance it has to the nearest object in the scene, and if that distance is smaller than some arbitrary number(epsilon) you give the pixel the color of the object. 
 Otherwise, you keep checking until the distance exceeds the maximum distance that you have defined.
+
 One of the advantages of using raymarching is that is more efficient than raytracing and whilst it is more expensive initially it is very cheap to extend and manipulate it. Because of this, it is the best way to render fractals. A procedural terrain is just a complex fractal thus a ray marcher is one of the least expensive ways to generate and render a procedural terrain.
-Ray marching can also be used to combine object
+
+Ray marching can also be used to combine objects. there are multiple types of combinations
 
 ## Applications
 The ways in which a ray marcher can be used vary a lot. Here are a few examples:
