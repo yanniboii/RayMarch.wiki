@@ -11,9 +11,9 @@ Müller, M.(2003). Particle-Based Fluid Simulation for Interactive Applications.
 
 ## Sources
 
-* Quilez, I. (1998-2024). computer graphics, mathematics, shaders, fractals and more. Retrieved from Inigo Quilez:
+* Quilez, I. (1998-2024). computer graphics, mathematics, shaders, fractals and more. Retrieved from Inigo Quilez.
 [https://iquilezles.org/articles/](https://iquilezles.org/articles/)
-* Wong, J. (2016, July 15). Ray Marching and Signed Distance Functions. Retrieved from Jamie Wong:
+* Wong, J. (2016, July 15). Ray Marching and Signed Distance Functions. Retrieved from Jamie Wong.
 [https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/#the-raymarching-algorithm](https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/#the-raymarching-algorithm)
 * Brown, M.R. (2017, December). PERFORMANCE TECHNIQUES FOR RENDERING PROCEDURALLY
 GENERATED TERRAIN IN VIRTUAL REALITY USING RAY MARCHING. [https://www.michaelrichardbrown.com/Performance%20Techniques%20for%20Rendering%20Procedurally%20Generated%20Terrain%20in%20Virtual%20Reality%20using%20Ray%20Marching.pdf](https://www.michaelrichardbrown.com/Performance%20Techniques%20for%20Rendering%20Procedurally%20Generated%20Terrain%20in%20Virtual%20Reality%20using%20Ray%20Marching.pdf)
