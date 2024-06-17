@@ -2,6 +2,7 @@
 Ray marching is a rendering technique that renders an image by sending out a ray for each pixel on the screen. For each ray, you measure the distance it has to the nearest object in the scene, and if that distance is smaller than some arbitrary number(epsilon) you give the pixel the color of the object. 
 Otherwise, you keep checking until the distance exceeds the maximum distance that you have defined.
 
+## Applications
 The ways in which a ray marcher can be used vary a lot. Here are a few examples:
 * Particle-based fluid simulations. 
 Müller, M.(2003). Particle-Based Fluid Simulation for Interactive Applications.
@@ -9,6 +10,7 @@ Müller, M.(2003). Particle-Based Fluid Simulation for Interactive Applications.
 * Volumetric lighting 
 Pestana, A. (2014, August 16). Volumetric lights.
 [https://www.alexandre-pestana.com/volumetric-lights/](https://www.alexandre-pestana.com/volumetric-lights/)
+
 
 
 **Evaluation Proposal:** Make a raymarcher in unity and compare the fps using [different parameters](Number of cubes, number of spheres number of spheres, and cubes, with normal calculation).
