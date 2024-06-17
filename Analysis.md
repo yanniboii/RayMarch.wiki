@@ -3,6 +3,8 @@ Ray marching is a rendering technique that renders an image by sending out a ray
 
 The ways in which a ray marcher can be used vary a lot.
 
+**Evaluation Proposal:** Make a raymarcher in unity and compare the fps using [different parameters](Number of cubes, number of spheres number of spheres and cubes, with normal calculation).
+
 ## Sources
 
 * Quilez, I. (1998-2024). computer graphics, mathematics, shaders, fractals and more. Retrieved from Inigo Quilez:
@@ -11,4 +13,3 @@ The ways in which a ray marcher can be used vary a lot.
 [https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/#the-raymarching-algorithm](https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/#the-raymarching-algorithm)
 * [https://www.michaelrichardbrown.com/Performance%20Techniques%20for%20Rendering%20Procedurally%20Generated%20Terrain%20in%20Virtual%20Reality%20using%20Ray%20Marching.pdf](https://www.michaelrichardbrown.com/Performance%20Techniques%20for%20Rendering%20Procedurally%20Generated%20Terrain%20in%20Virtual%20Reality%20using%20Ray%20Marching.pdf)
 
-**Evaluation Proposal:** Make a raymarcher in unity and compare the fps using [different parameters](Number of cubes, number of spheres number of spheres and cubes, with normal calculation).
