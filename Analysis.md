@@ -1,6 +1,7 @@
 # Description
+Ray marching is a rendering technique that renders an image by sending out a ray for each pixel on the screen. For each ray, you measure the distance it has to the nearest object in the scene, and if that distance is smaller than some arbitrary number(epsilon) you give the pixel the color of the object. otherwise, you keep checking until the distance exceeds the maximum distance that you have defined.
 
-While making this Raymarcher I used the following tutorials:
+While making this Ray marcher I used the following tutorials:
 
 * [https://iquilezles.org/articles/](https://iquilezles.org/articles/)
 * [https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/#the-raymarching-algorithm](https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/#the-raymarching-algorithm)
