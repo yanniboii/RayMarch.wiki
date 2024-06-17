@@ -4,7 +4,7 @@ Otherwise, you keep checking until the distance exceeds the maximum distance tha
 
 The ways in which a ray marcher can be used vary a lot. Here are a few examples:
 * Particle based fluid simulations 
-Müller, M.()
+Müller, M.(2003). Particle-Based Fluid Simulation for Interactive Applications.
 [https://matthias-research.github.io/pages/publications/sca03.pdf](https://matthias-research.github.io/pages/publications/sca03.pdf)
 
 **Evaluation Proposal:** Make a raymarcher in unity and compare the fps using [different parameters](Number of cubes, number of spheres number of spheres, and cubes, with normal calculation).
