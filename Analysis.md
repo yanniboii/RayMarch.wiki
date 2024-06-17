@@ -5,9 +5,9 @@ Otherwise, you keep checking until the distance exceeds the maximum distance tha
 One of the advantages of using raymarching is that is more efficient than raytracing and whilst it is more expensive initially it is very cheap to extend and manipulate it. Because of this, it is the best way to render fractals. A procedural terrain is just a complex fractal thus a ray marcher is one of the least expensive ways to generate and render a procedural terrain.
 
 Ray marching can also be used to combine objects. there are multiple types of combinations such as:
-* Subtraction
-* Union
-* Intersection
+* Subtraction.
+* Union.
+* Intersection.
 These combinations can also be smoothed out using various smoothing functions.
 
 ## Applications
