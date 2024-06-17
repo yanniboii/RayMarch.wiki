@@ -17,7 +17,7 @@ Pestana, A. (2014, August 16). Volumetric lights.
 [https://www.alexandre-pestana.com/volumetric-lights/](https://www.alexandre-pestana.com/volumetric-lights/)
 * Volumetric clouds.
 
-* Fractal renderering
+* Fractal renderering.
 
 
 
