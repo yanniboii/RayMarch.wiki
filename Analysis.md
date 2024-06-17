@@ -1,13 +1,12 @@
 # Description
 Ray marching is a rendering technique that renders an image by sending out a ray for each pixel on the screen. For each ray, you measure the distance it has to the nearest object in the scene, and if that distance is smaller than some arbitrary number(epsilon) you give the pixel the color of the object. otherwise, you keep checking until the distance exceeds the maximum distance that you have defined.
 
-The ways in wich a ray marcher can be used differs a lot.
+The ways in which a ray marcher can be used vary a lot.
 
 ## Sources
 
-***
-
-* [https://iquilezles.org/articles/](https://iquilezles.org/articles/)
+* Quilez, I. (1998-2024). computer graphics, mathematics, shaders, fractals and more. Retrieved from Inigo Quilez:
+[https://iquilezles.org/articles/](https://iquilezles.org/articles/)
 * [https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/#the-raymarching-algorithm](https://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/#the-raymarching-algorithm)
 * [https://www.michaelrichardbrown.com/Performance%20Techniques%20for%20Rendering%20Procedurally%20Generated%20Terrain%20in%20Virtual%20Reality%20using%20Ray%20Marching.pdf](https://www.michaelrichardbrown.com/Performance%20Techniques%20for%20Rendering%20Procedurally%20Generated%20Terrain%20in%20Virtual%20Reality%20using%20Ray%20Marching.pdf)
 
