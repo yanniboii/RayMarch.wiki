@@ -8,6 +8,7 @@ Ray marching can also be used to combine objects. there are multiple types of co
 * Subtraction.
 * Union.
 * Intersection.
+
 These combinations can also be smoothed out using various smoothing functions.
 
 ## Applications
