@@ -50,19 +50,23 @@ The results that I got with the following tests were done using the following se
 At first, I wanted to use the Unity profiler to measure the fps but that was harder than I thought because the data I get from the profiler is in a .data file thus I couldn't use it in Excel to make a graph. I measured the amount of cubes and spheres that my ray marcher can render and how much impact the normal calculation has on the performance. To get the measurements I wanted from these tests I made a script that logs the fps every second into a csv file. This CSV file I then took to Excel and made a graph out of it and took the average fps of the current file and then I made another graph with the averages to make a graph that shows the differences in fps between the amount of cubes and spheres with or without normals. I noticed that the first fps measured was also way higher than the rest even though I was skipping the first 5 frames so I omitted the first fps measurement out of all my tests. 
 
 ### Analysis
-In total I did 54 test and took the measurements the different variables were Sphere/Cube amount, normal calculation and smoothing. I took the average fps of those tests and made 3 graphs out of them:
+In total, I did 54 tests and took the measurements the different variables were Sphere/Cube amount, normal calculation and smoothing. I took the average fps of those tests and made 3 graphs out of them:
 
 ![image](https://github.com/yanniboii/RayMarch/assets/125374308/5fddf574-acf4-4177-97c0-1ee0a420ccad)
 
-The First graph the impact the amount of spheres, normal calculation, and smoothing have on the fps. As you can see the fps is the highest for the normal and smoothed versions until we get to 16 and 32 spheres.
+The First graph shows the impact the number of spheres, normal calculations, and smoothing have on the fps. As you can see the fps is the highest for the normal and smoothed versions until we get to 16 and 32 spheres.
 
 ![image](https://github.com/yanniboii/RayMarch/assets/125374308/9bdea0e3-0198-4479-b73e-0fab9b8832da)
 
-The second graph can clearly show that the
+The second graph clearly shows that the cubes have worse performance than the spheres but it also shows that the 3 variables are more aligned than in the first graph. Through this, we can determine that the first one wasn't slower because it took longer but because the computer was busy with something else.
 
 ![image](https://github.com/yanniboii/RayMarch/assets/125374308/143e3811-0b69-4600-8b1f-da84e35d3a23)
 
-The third graph
+The third graph shows that performance is even lower than with the first two this is due to it having to do both cubes and spheres at once thus there are 2 times as many objects in the scene. You can also clearly see that the smoothing operation is dealing the heaviest toll on the fps.
+
+
+## Conclusion
+Currently, the ray marcher loses a lot of frames once it has to load more than 8 objects. This can be improved by adding domain repetition so that I can generate an infinite amount of objects in the scene.
 
 ## Sources
 
