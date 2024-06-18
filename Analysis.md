@@ -26,7 +26,7 @@ Pestana, A. (2014, August 16). Volumetric lights.
 [https://www.alexandre-pestana.com/volumetric-lights/](https://www.alexandre-pestana.com/volumetric-lights/)
 * Volumetric clouds.
 
-Bittner, K. (_unknown_). The Current State of the Art in Real-Time Cloud
+Bittner, K. (2018-unkown). The Current State of the Art in Real-Time Cloud
 Rendering With Raymarching.
 [https://www.researchgate.net/profile/Karl-Bittner/publication/343404421_The_Current_State_of_the_Art_in_Real-Time_Cloud_Rendering_With_Raymarching/links/5f2894e992851cd302d84be6/The-Current-State-of-the-Art-in-Real-Time-Cloud-Rendering-With-Raymarching.pdf](https://www.researchgate.net/profile/Karl-Bittner/publication/343404421_The_Current_State_of_the_Art_in_Real-Time_Cloud_Rendering_With_Raymarching/links/5f2894e992851cd302d84be6/The-Current-State-of-the-Art-in-Real-Time-Cloud-Rendering-With-Raymarching.pdf)
 * Fractal renderering. 
