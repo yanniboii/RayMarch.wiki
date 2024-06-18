@@ -1,8 +1,11 @@
+
+![image](https://github.com/yanniboii/RayMarch/assets/125374308/dc735e5b-5015-4b1e-82d8-0e3275396221)
+
 # Description
 Ray marching is a rendering technique that renders an image by sending out a ray for each pixel on the screen. For each ray, you measure the distance it has to the nearest object in the scene, and if that distance is smaller than some arbitrary number(epsilon) you give the pixel the color of the object. 
 Otherwise, you keep checking until the distance exceeds the maximum distance that you have defined.
 
-One of the advantages of using raymarching is that is more efficient than raytracing and whilst it is more expensive initially it is very cheap to extend and manipulate it. Because of this, it is the best way to render fractals. A procedural terrain is just a complex fractal thus a ray marcher is one of the least expensive ways to generate and render a procedural terrain.
+One of the advantages of using raymarching is that it's more efficient than raytracing and whilst it is more expensive than rasterization initially it is very cheap to extend and manipulate it. Because of this, it is the best way to render fractals. A procedural terrain is just a complex fractal thus a ray marcher is one of the least expensive ways to generate and render a procedural terrain.
 
 Ray marching can also be used to combine objects. there are multiple types of combinations such as:
 * Subtraction.
@@ -14,18 +17,52 @@ These combinations can also be smoothed out using various smoothing functions.
 ## Applications
 The ways in which a ray marcher can be used vary a lot. Here are a few examples:
 * Particle-based fluid simulations. 
+
 Müller, M.(2003). Particle-Based Fluid Simulation for Interactive Applications.
 [https://matthias-research.github.io/pages/publications/sca03.pdf](https://matthias-research.github.io/pages/publications/sca03.pdf)
 * Volumetric lighting.
+
 Pestana, A. (2014, August 16). Volumetric lights.
 [https://www.alexandre-pestana.com/volumetric-lights/](https://www.alexandre-pestana.com/volumetric-lights/)
 * Volumetric clouds.
 
-* Fractal renderering.
+Bittner, K. (_unknown_). The Current State of the Art in Real-Time Cloud
+Rendering With Raymarching.
+* Fractal renderering. 
 
+Semrau, A., Sawicki D.(2024). Efficiency of 3D Fractal Generation Through Raymarching 
+[https://www.scitepress.org/Papers/2024/123805/123805.pdf](https://www.scitepress.org/Papers/2024/123805/123805.pdf)
+
+
+
+***
 
 
 **Evaluation Proposal:** Make a raymarcher in unity and compare the fps using [different parameters](Number of cubes, number of spheres number of spheres, and cubes, with normal calculation).
+
+## Evaluation
+### Hardware
+The results that I got with the following tests were done using the following setup:
+* CPU: Intel Core i9 10900K
+* GPU: NVIDIA Geforce RTX 3060
+* RAM: 32 GB DDR4
+### Testing
+At first, I wanted to use the Unity profiler to measure the fps but that was harder than I thought because the data I get from the profiler is in a .data file thus I couldn't use it in Excel to make a graph. I measured the amount of cubes and spheres that my ray marcher can render and how much impact the normal calculation has on the performance. To get the measurements I wanted from these tests I made a script that logs the fps every second into a csv file. This CSV file I then took to Excel and made a graph out of it and took the average fps of the current file and then I made another graph with the averages to make a graph that shows the differences in fps between the amount of cubes and spheres with or without normals. I noticed that the first fps measured was also way higher than the rest even though I was skipping the first 5 frames so I omitted the first fps measurement out of all my tests. 
+
+### Analysis
+In total I did 54 test and took the measurements the different variables were Sphere/Cube amount, normal calculation and smoothing. I took the average fps of those tests and made 3 graphs out of them:
+
+![image](https://github.com/yanniboii/RayMarch/assets/125374308/5fddf574-acf4-4177-97c0-1ee0a420ccad)
+
+The First graph the impact the amount of spheres, normal calculation, and smoothing have on the fps. As you can see the fps is the highest for the normal and smoothed versions until we get to 16 and 32 spheres.
+
+![image](https://github.com/yanniboii/RayMarch/assets/125374308/9bdea0e3-0198-4479-b73e-0fab9b8832da)
+
+The second graph can clearly show that the
+
+![image](https://github.com/yanniboii/RayMarch/assets/125374308/143e3811-0b69-4600-8b1f-da84e35d3a23)
+
+The third graph
 
 ## Sources
 
